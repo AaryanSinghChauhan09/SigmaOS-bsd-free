@@ -1,18 +1,18 @@
-# SigmaOS-SigmaOS-bsd-free Component Wiki
+# SigmaOS-bsd-free Component Wiki
 
 ## Overview
-SigmaOS-SigmaOS-bsd-free provides SigmaOS BSD component - Rust implementation for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS-bsd-free provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
 ## Principles
-- Single Responsibility
-- SigmaOS-bsd-free Abstraction
-- Fail-Fast on SigmaOS-bsd-free Initialization Errors
-- Deterministic SigmaOS-bsd-free Setup
-- Clear Abstraction Over SigmaOS-bsd-free APIs
-- Composition over Inheritance for SigmaOS-bsd-free extensions
+- **Single Responsibility**: Each component has a single well-defined purpose
+- **SigmaOS-bsd-free Abstraction**: Clear abstraction over the component's APIs and functionality
+- **Fail-Fast on SigmaOS-bsd-free Initialization Errors**: Fail-fast principle for initialization errors
+- **Deterministic SigmaOS-bsd-free Setup**: Deterministic initialization and configuration
+- **Clear Abstraction Over SigmaOS-bsd-free APIs**: Well-defined, clear APIs
+- **Composition over Inheritance for SigmaOS-bsd-free extensions**: Use composition patterns for extensions
 
 ## Architecture
-SigmaOS-SigmaOS-bsd-free follows a SigmaOS-bsd-free pattern:
+SigmaOS-bsd-free follows a SigmaOS-bsd-free pattern:
 - **SigmaOS-bsd-free Core**: Provides SigmaOS-bsd-free support, SigmaOS-bsd-free management, and SigmaOS-bsd-free tracking
 - **Management**: Supports SigmaOS-bsd-free management, SigmaOS-bsd-free configuration, and SigmaOS-bsd-free lifecycle
 - **Tracking**: Supports SigmaOS-bsd-free status, SigmaOS-bsd-free tracking, and SigmaOS-bsd-free lifecycle
@@ -20,10 +20,10 @@ SigmaOS-SigmaOS-bsd-free follows a SigmaOS-bsd-free pattern:
 
 ## API
 The component provides the following public APIs:
--  - Manage a SigmaOS-bsd-free by given configuration
--  - Register a SigmaOS-bsd-free by given name
--  - Get SigmaOS-bsd-free status and SigmaOS-bsd-free availability
--  - Track SigmaOS-bsd-free management and SigmaOS-bsd-free tracking
+- Manage a SigmaOS-bsd-free by given configuration
+- Register a SigmaOS-bsd-free by given name
+- Get SigmaOS-bsd-free status and SigmaOS-bsd-free availability
+- Track SigmaOS-bsd-free management and SigmaOS-bsd-free tracking
 - Error types for SigmaOS-bsd-free failure scenarios or unsupported SigmaOS-bsd-free types
 
 ## Test Structure (Arrange-Act-ASSERT)
@@ -32,11 +32,8 @@ All tests follow the AAA pattern:
 2. **Act**: Execute the code under test (SigmaOS-bsd-free init, SigmaOS-bsd-free management)
 3. **Assert**: Verify the expected SigmaOS-bsd-free results
 
-Example:
-
-
 ## Development
-- Follows Rust best practices with 
+- Follows best practices with clear abstraction boundaries
 - SigmaOS-bsd-free initialization is best-effort; gracefully degrades on unsupported configurations
 - Comprehensive error types for all SigmaOS-bsd-free failure scenarios
 - Unit tests provided for SigmaOS-bsd-free management and configuration
