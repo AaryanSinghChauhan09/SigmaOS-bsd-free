@@ -2,6 +2,8 @@
 name = "sigmaos_bsd_free"
 version = "0.1.0"
 edition = "2021"
+license = "GPL-3.0-or-later"
+description = "SigmaOS bsd-free component"
 
 [lib]
 name = "sigmaos_bsd_free"
