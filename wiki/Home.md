@@ -1,6 +1,6 @@
 # SigmaOS-bsd-free
 
-SigmaOS BSD component - Rust implementation
+BSD system persona for SigmaOS.
 
 ## Overview
 
