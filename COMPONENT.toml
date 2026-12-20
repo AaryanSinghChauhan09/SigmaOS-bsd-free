@@ -1,6 +1,6 @@
 [component]
 name = "SigmaOS-bsd-free"
-description = "SigmaOS BSD component - Rust implementation"
+description = "BSD system persona for SigmaOS"
 version = "0.1.0"
 tier = 1
 
