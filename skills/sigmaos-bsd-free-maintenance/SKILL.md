@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-bsd-free` code, tests, manifests, or 
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 1 |
-| **Provides** | None declared |
+| **Provides** | "sigmaos-bsd-free" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
