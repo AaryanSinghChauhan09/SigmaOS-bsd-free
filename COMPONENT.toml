@@ -13,4 +13,4 @@ provides = ["sigmaos-bsd-free"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
