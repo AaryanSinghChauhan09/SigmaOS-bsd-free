@@ -1,9 +1,9 @@
 # SigmaOS-bsd-free
 
 - **Description:** BSD system persona for SigmaOS
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~235 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-bsd-free`
 
 ## Quick start
